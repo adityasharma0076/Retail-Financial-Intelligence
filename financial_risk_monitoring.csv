@@ -1,0 +1,6 @@
+previous_period,current_period,ocf_change,fcf_change,cash_conversion,risk_score,risk_level,alerts,period_comparability
+FY2024,FY2025,-1111.7000000000003,-1147.1000000000004,1.5615876660652779,1,MODERATE,YoY free cash flow deterioration,Different week counts
+Q2 2025,Q2 2026,-90.69999999999993,-94.69999999999993,3.413165266106443,1,MODERATE,YoY free cash flow deterioration,Equal week counts
+Q3 2025,Q3 2026,286.6,341.9,-0.32061688311688313,2,MODERATE,Negative operating cash flow,Equal week counts
+H1 2025,H1 2026,248.20000000000005,247.2000000000001,2.231597323247018,0,LOW,No rule triggered,Equal week counts
+9M 2025,9M 2026,534.8,589.1,1.1659040840535502,0,LOW,No rule triggered,Equal week counts
