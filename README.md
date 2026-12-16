@@ -13,6 +13,13 @@ structured data preparation, financial reconciliation,
 profitability analysis, cash flow monitoring, scenario
 analysis and executive reporting.
 
+## Executive Financial Intelligence Dashboard
+
+![Executive Dashboard](Executive_Dashboard.png)
+
+The dashboard consolidates quarterly financial performance,
+cash flow generation, scenario stress testing, sensitivity
+analysis and automated financial risk indicators.
 ## Analytical Scope
 
 - 3 financial reports
